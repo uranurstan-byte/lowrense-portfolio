@@ -210,3 +210,51 @@ dialog[open]{animation:riseIn .25s both}
   .add, .mobile-toggle, .cart-button { min-height: 44px; }
   .add { min-width: 44px; }
 }
+
+/* Lowrense studio contact */
+.studio-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px var(--gutter);
+  color: #f7f0e3;
+  background: linear-gradient(110deg, #24211b, #3c3022 65%, #30251b);
+  border-bottom: 1px solid #b99a69;
+}
+.studio-contact-copy { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 13px; }
+.studio-contact-label { color: #dec18e; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+.studio-contact-copy strong { font: 700 clamp(20px, 2.2vw, 30px)/1.15 Georgia, serif; letter-spacing: -.035em; }
+.studio-contact-note { color: #ded2bd; font-size: 14px; }
+.studio-contact-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.studio-contact-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 8px 13px;
+  border: 1px solid #c9aa78;
+  border-radius: 6px;
+  color: #fff5e2;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background .2s, border-color .2s;
+}
+.studio-contact-links a:hover { background: #59452b; border-color: #f0d29a; }
+.studio-contact-links a:focus-visible { outline: 2px solid #f8d899; outline-offset: 3px; }
+.studio-contact-links svg { width: 19px; height: 19px; flex: none; }
+.studio-contact-links .studio-whatsapp svg { color: #8fe5a7; }
+.studio-contact-links .studio-telegram svg { color: #9bd9f7; }
+@media (max-width: 850px) {
+  .studio-contact { align-items: flex-start; flex-direction: column; gap: 11px; padding-block: 15px; }
+  .studio-contact-copy { flex-direction: column; gap: 3px; }
+  .studio-contact-links { gap: 6px; }
+}
+@media (max-width: 390px) {
+  .studio-contact-links a { padding-inline: 9px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .studio-contact-links a { transition: none; }
+}
