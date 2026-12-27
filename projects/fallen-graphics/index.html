@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FALLEN — Digital Art Exhibition</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="avatar-fallen.png">
+</head>
+<body>
+  <main>
+    <section class="hero" id="home">
+      <div class="atmosphere" aria-hidden="true"></div>
+      <header class="header">
+        <a class="brand" href="#home" aria-label="Fallen — главная">
+          <img class="brand-avatar" src="avatar-fallen.png" alt="" width="40" height="40">
+          <span>FALLEN</span>
+        </a>
+        <nav id="navigation" aria-label="Основная навигация">
+          <a class="active" href="#home">Главная</a>
+          <a href="#about">О проекте</a>
+          <a href="#collection">Коллекция</a>
+          <a href="#works">Мои работы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <button class="menu" aria-label="Открыть меню" aria-expanded="false">☰</button>
+        <a class="header-cta" href="#collection">Смотреть выставку <span>↗</span></a>
+      </header>
+      <div class="shard shard-one" aria-hidden="true"></div>
+      <div class="shard shard-two" aria-hidden="true"></div>
+      <div class="shard shard-three" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><i></i> DIGITAL ART EXHIBITION <i></i></p>
+        <h1><span>THE FALL OF</span><span>HUMANITY</span></h1>
+        <img class="angel" src="statue-restored.png" alt="Крылатая скульптура с распростёртыми руками">
+        <a class="hero-button" href="#about">Узнать больше <span>↓</span></a>
+      </div>
+      <div class="hero-footer"><span>01 / 03</span><span>ПРОКРУТИТЕ ВНИЗ</span><span>FALLEN ©</span></div>
+    </section>
+    <section class="section about" id="about">
+      <p class="label">01 / О ПРОЕКТЕ</p>
+      <h2>Искусство на границе эпох</h2>
+      <p>FALLEN — цифровая выставка о падении, свободе и человеческой природе. Классическая скульптура встречается с выразительным языком современной визуальной культуры.</p>
+    </section>
+    <section class="section collection" id="collection">
+      <p class="label">02 / КОЛЛЕКЦИЯ</p>
+      <h2>Три взгляда</h2>
+      <div class="cards">
+        <button class="card" data-title="Падение" data-description="Образ крылатой фигуры в момент утраты равновесия."><b>01</b><strong>Падение</strong><span>Открыть ↗</span></button>
+        <button class="card" data-title="Тень" data-description="Исследование контраста света и темноты в скульптурной форме."><b>02</b><strong>Тень</strong><span>Открыть ↗</span></button>
+        <button class="card" data-title="Возрождение" data-description="Новый взгляд на классическую форму и идею освобождения."><b>03</b><strong>Возрождение</strong><span>Открыть ↗</span></button>
+      </div>
+    </section>
+    <section class="section works" id="works">
+      <p class="label">03 / ПОРТФОЛИО</p>
+      <h2>Мои работы</h2>
+      <a class="work-project" href="#home">
+        <div class="work-cover" aria-hidden="true">
+          <span>FALLEN</span>
+          <img src="statue-restored.png" alt="">
+        </div>
+        <div class="work-info">
+          <p class="label">01 / ВЕБ-САЙТ</p>
+          <h3>FALLEN</h3>
+          <p>Интерактивный сайт цифровой выставки с анимацией и объёмной графикой.</p>
+          <span class="work-link">Посмотреть сайт ↑</span>
+        </div>
+      </a>
+    </section>
+    <section class="section contact" id="contact">
+      <p class="label">04 / КОНТАКТЫ</p>
+      <h2>Связаться с нами</h2>
+      <a href="mailto:uranurstan@gmail.com">uranurstan@gmail.com ↗</a>
+    </section>
+  </main>
+  <dialog><button class="close" aria-label="Закрыть">×</button><p class="label">FALLEN / КОЛЛЕКЦИЯ</p><h2></h2><p class="description"></p></dialog>
+  <script src="script.js"></script>
+  <script src="scene.js"></script>
+</body>
+</html>
+
