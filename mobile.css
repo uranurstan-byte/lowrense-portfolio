@@ -1,0 +1,67 @@
+/* Mobile layout and touch controls */
+@media (max-width: 800px) {
+  .nav {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    height: auto;
+    padding: 12px 15px 8px;
+    gap: 8px 12px;
+  }
+  .nav .brand { grid-column: 1; grid-row: 1; }
+  .nav .mini { grid-column: 2; grid-row: 1; width: 28px; height: 36px; }
+  .nav .links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 14px;
+    border-top: 1px solid #ffffff18;
+  }
+  .nav .links a, .nav .links a:nth-child(2) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 4px 5px;
+  }
+  .hero { min-height: 0; }
+  .stage { width: min(100% - 32px, 620px); }
+  .copy { padding-top: 30px; }
+  .hero-title { font-size: clamp(46px, 13vw, 92px); overflow-wrap: anywhere; }
+  .lead { font-size: clamp(16px, 4.2vw, 20px); line-height: 1.5; }
+  .actions { display: flex; flex-wrap: wrap; }
+  .actions .btn, .project-link, .contact-actions a, .motion {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .visual { height: clamp(300px, 92vw, 470px); min-width: 0; }
+  .spin-controls { gap: 6px; padding: 4px 6px; bottom: 6px; }
+  .spin-controls button { width: 42px; height: 42px; }
+  .spin-controls .view-mode { padding: 0 10px; }
+  .content { padding: 40px 16px; }
+  .cards { gap: 14px; }
+  .project-media .project-image { height: clamp(165px, 54vw, 290px); }
+  .cardbody { padding: 18px; }
+  .about { margin-top: 24px; }
+  .contact-actions { gap: 10px; }
+  .footer { padding: 20px 16px; gap: 14px; }
+}
+@media (max-width: 380px) {
+  .nav { padding: 8px 11px 4px; }
+  .nav .brand { font-size: 20px; }
+  .nav .brand .mark { display: block; }
+  .nav .links { font-size: 13px; }
+  .actions .btn { width: 100%; }
+}
+@media (hover: none) {
+  .project-card:hover { transform: none; }
+}
+.visual.no-3d .spin-controls { display: none; }
+@media (max-width: 800px) {
+  .visual #can { width: 76%; left: 12%; }
+  .project-media img { image-rendering: auto; }
+}
+[hidden] { display: none !important; }
+.visual.no-3d #can { pointer-events: none; }

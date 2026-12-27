@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lowrense — Web Studio</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100d19;color:#f4efff;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer} .hero{position:relative;overflow:hidden;min-height:790px;background:radial-gradient(ellipse at 76% 43%,#6037a0 0%,#322057 26%,transparent 55%),radial-gradient(ellipse at 15% 95%,#30204e,transparent 45%),#100d19} .hero:before{content:"";position:absolute;inset:0;opacity:.2;background-image:linear-gradient(#b79aff25 1px,transparent 1px),linear-gradient(90deg,#b79aff25 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(transparent,#000)} .nav{position:relative;z-index:3;margin:22px auto 0;width:min(1400px,94%);height:70px;border:1px solid #ffffff22;border-radius:22px;background:#21192dc9;backdrop-filter:blur(18px);display:flex;align-items:center;justify-content:space-between;padding:0 24px;gap:16px}.brand{font-weight:900;letter-spacing:-1.5px;font-size:28px;display:flex;align-items:center;gap:10px}.mark{width:36px;height:36px;background:linear-gradient(145deg,#e6bcff,#8356f6 60%,#3c1b85);border-radius:12px;display:grid;place-items:center;color:#130c20;font-size:25px;transform:rotate(-12deg)} .links{display:flex;align-items:center;gap:28px;color:#d3c7e8;font-size:14px}.links a:hover{color:white}.mini{width:34px;height:42px;cursor:pointer}.contact{border:1px solid #ac82ff66;background:#9d6cff22;padding:12px 17px;border-radius:13px;font-size:14px;font-weight:bold}.stage{position:relative;width:min(1400px,92%);margin:auto;min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center}.copy{position:relative;z-index:2;padding:65px 0 75px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #ad86ff55;background:#a172ff13;border-radius:50px;padding:8px 13px;color:#dbc9ff;font-size:11px;letter-spacing:2px;font-weight:700}.dot{width:8px;height:8px;background:#b69aff;border-radius:50%;box-shadow:0 0 14px #ae83ff}h1{font-size:clamp(60px,8.7vw,145px);line-height:.91;letter-spacing:-.085em;margin:26px 0 20px;font-weight:900}.gradient{color:#c5a3ff;background:linear-gradient(110deg,#f3eaff,#ad80ff 50%,#7650e7);background-clip:text;-webkit-text-fill-color:transparent}.lead{font-size:clamp(17px,1.65vw,25px);line-height:1.45;max-width:520px;color:#cfc2df}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:16px 23px;border-radius:15px;font-weight:700;border:1px solid #ffffff30;display:inline-block}.primary{background:linear-gradient(125deg,#c6a7ff,#9360fa);color:#170d2c;box-shadow:0 7px 30px #8550ff45}.secondary{background:#ffffff0a}.visual{position:relative;height:600px;min-width:0;display:grid;place-items:center}.orbit{position:absolute;width:85%;aspect-ratio:1;border:1px solid #bb97ff55;border-radius:50%;transform:rotateX(67deg) rotate(-25deg);box-shadow:0 0 45px #9864ff30}.orbit.two{width:105%;border-color:#c69cff30}.glow{position:absolute;width:72%;height:65%;background:radial-gradient(ellipse,#b681ff55,transparent 68%);filter:blur(20px)}#can{width:100%;height:100%;position:absolute;inset:0;filter:drop-shadow(0 30px 25px #0c051c77)}.tag{position:absolute;right:0;bottom:42px;border:1px solid #c39cff55;background:#25163fba;padding:9px 12px;border-radius:12px;font-size:11px;letter-spacing:2px;color:#d9c2ff}.spark{position:absolute;color:#cfaaff;font-size:24px;animation:twinkle 3s infinite alternate}.s1{top:16%;left:14%}.s2{right:8%;top:30%;font-size:15px;animation-delay:1s}@keyframes twinkle{to{opacity:.25;transform:scale(.7)}}.strip{position:relative;border-top:1px solid #ffffff1c;border-bottom:1px solid #ffffff1c;padding:17px 4%;display:flex;justify-content:space-between;gap:12px;color:#bca9d5;font-size:11px;letter-spacing:2px;text-transform:uppercase}.content{max-width:1400px;margin:auto;padding:75px 4%}.sectionlabel{color:#bc99ff;font-size:12px;letter-spacing:3px;font-weight:bold}h2{font-size:clamp(38px,5vw,76px);letter-spacing:-.06em;margin:12px 0 26px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid #ffffff1c;border-radius:22px;overflow:hidden;background:#1b1527}.art{height:180px;position:relative;overflow:hidden;display:grid;place-items:center}.art:before{content:"";width:100px;height:100px;border-radius:28px;transform:rotate(-25deg);border:1px solid #ffffff77;background:linear-gradient(145deg,#ffffff55,#ffffff05);box-shadow:20px 20px 0 #ffffff16,0 0 60px #ffffff33}.a1{background:radial-gradient(circle at 65% 35%,#a880ff,#452479 60%,#251335)}.a2{background:radial-gradient(circle at 35% 35%,#68d9d4,#23617a 60%,#112539)}.a3{background:radial-gradient(circle at 60% 30%,#ff9b92,#823e6b 60%,#321831)}.cardbody{padding:22px}.card h3{margin:0 0 8px;font-size:23px}.muted{color:#b6a8c9;line-height:1.5;margin:0}.about{margin-top:60px;padding:30px;border:1px solid #ffffff20;border-radius:24px;background:linear-gradient(120deg,#26183c,#181320)}.footer{padding:35px 4%;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;align-items:center;gap:16px}.phone{font-size:clamp(20px,3vw,38px);font-weight:bold;color:#cfb7ff}.toggle{position:absolute;right:0;top:0;opacity:0}.motion{border:1px solid #ffffff33;border-radius:20px;background:#20162d;color:#dbcaff;padding:8px 12px;font-size:12px}.footvisual{display:flex;align-items:center;gap:12px}
+@media(max-width:800px){.nav{padding:0 14px;height:62px}.links{gap:12px}.links a:nth-child(2){display:none}.contact{display:none}.stage{grid-template-columns:1fr;min-height:0}.copy{padding:50px 0 0}.visual{height:380px}.hero{min-height:0}.cards{grid-template-columns:1fr}.strip{font-size:9px;letter-spacing:1px}.content{padding:45px 4%}.footer{flex-wrap:wrap}.tag{bottom:15px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important}}
+
+#can,.mini{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#can.grabbing,.mini.grabbing{cursor:grabbing}
+#can:focus-visible{outline:2px solid #bf9cff;outline-offset:-12px;border-radius:24px}
+.hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);font-size:12px;color:#decaff;background:#25163fbb;border:1px solid #c39cff44;padding:8px 12px;border-radius:30px;pointer-events:none;white-space:nowrap}
+@media(max-width:800px){
+.nav{width:94%;gap:8px;margin-top:12px;border-radius:16px}
+.brand{font-size:21px;gap:6px}.mark{width:28px;height:28px;border-radius:9px;font-size:19px}
+.links{gap:10px;font-size:12px}.mini{width:26px;height:36px}
+.stage{width:92%}.copy{padding:38px 0 0}.visual{height:clamp(290px,82vw,470px)}
+.tag{display:none}.hint{bottom:4px}.strip span:nth-child(2){display:none}
+.actions{margin-top:20px;gap:8px}.btn{padding:13px 15px;font-size:14px}
+h1{font-size:clamp(58px,14vw,105px);margin:20px 0 14px}.lead{margin:0}
+.about{padding:20px;margin-top:30px}.art{height:145px}
+}
+@media(max-width:380px){.nav{padding:0 9px}.links{gap:7px;font-size:11px}.mini{width:21px}.brand{font-size:18px}.mark{display:none}}
+ .spin-controls{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;color:#decaff;font-size:12px;background:#25163fbb;border:1px solid #c39cff44;border-radius:30px;padding:3px 6px}.spin-controls button{width:34px;height:34px;border:0;border-radius:50%;background:#b38aff30;color:#f4eaff;font-size:21px}.spin-controls button:hover{background:#b38aff66}@media(max-width:800px){.visual{height:clamp(330px,95vw,470px)}} 
+/* Layered lighting follows the pointer in the product scene. */
+.hero{--px:0px;--py:0px;--lightx:75%;--lighty:43%}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at var(--lightx) var(--lighty),#ff66751c,transparent 38%);z-index:1}
+.visual{isolation:isolate}
+.visual .glow{transform:translate(var(--px),var(--py));transition:transform .18s ease-out}
+.visual .orbit{transform:translate(calc(var(--px) * -.45),calc(var(--py) * -.45)) rotateX(67deg) rotate(-25deg)}
+.visual .orbit.two{transform:translate(calc(var(--px) * -.8),calc(var(--py) * -.8)) rotateX(67deg) rotate(-25deg)}
+.scene-dust{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.scene-dust i{position:absolute;display:block;width:var(--size);height:var(--size);border-radius:50%;background:#ffd5cb;box-shadow:0 0 9px 2px #ff697788;opacity:var(--alpha);transform:translate(calc(var(--px) * var(--depth)),calc(var(--py) * var(--depth)));transition:transform .22s ease-out}
+#can{z-index:1}.spin-controls,.tag{z-index:2}
+@media(prefers-reduced-motion:reduce){.scene-dust,.hero::after{display:none}}
+
+.energy-field{position:absolute;inset:8% 10%;pointer-events:none;z-index:0;overflow:hidden;filter:drop-shadow(0 0 8px #ff415577)}
+.energy-field .ring{position:absolute;left:50%;top:50%;width:76%;height:76%;border:1px solid #ff94875c;border-radius:50%;transform:translate(-50%,-50%) rotate(var(--spin)) scaleY(.55);box-shadow:0 0 18px #ff4b4b33,inset 0 0 12px #ff7b6b22}
+.energy-field .ring:nth-child(2){width:92%;height:92%;border-color:#ffb4a52c;transform:translate(-50%,-50%) rotate(calc(var(--spin) + 32deg)) scaleY(.62)}
+.energy-field .ring:nth-child(3){width:62%;height:62%;border-color:#fff1cc66;transform:translate(-50%,-50%) rotate(calc(var(--spin) - 40deg)) scaleY(.7)}
+.energy-field .ring:after{content:"";position:absolute;top:12%;left:12%;width:7px;height:7px;background:#fff0db;border-radius:50%;box-shadow:0 0 12px 4px #ff573c}
+.visual .glow{background:radial-gradient(ellipse,#ff686b66,#fa354333 38%,transparent 70%)}
+@media(prefers-reduced-motion:reduce){.energy-field{display:none}}
+
+.project-card{display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.project-card:hover{transform:translateY(-4px);border-color:#b38aff88}
+.project-image{width:100%;height:clamp(170px,20vw,280px);object-fit:cover;display:block;background:#30203c}
+.project-card .cardbody{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.project-card h3{margin:0}.project-category{font-size:11px;letter-spacing:1px;color:#c6a8ff;text-transform:uppercase}
+.project-link{margin-top:auto;display:inline-block;background:#a575ff24;border:1px solid #b38aff66;border-radius:12px;padding:11px 15px;font-weight:bold}
+.project-card{position:relative}.project-avatar{position:absolute;top:14px;left:14px;width:60px;height:60px;border-radius:50%;box-shadow:0 4px 16px #0008;background:#2b1a13;z-index:2}
+.brand img.mark{transform:none;object-fit:contain;background:none;border-radius:50%}
+.photo-can{position:absolute;inset:0;width:100%;height:94%;object-fit:contain;pointer-events:none;z-index:1;filter:drop-shadow(0 22px 20px #08041470)}
+.visual:not(.show-3d) #can{opacity:0}
+.visual.show-3d .photo-can{display:none}
+.spin-controls .view-mode{width:auto;padding:0 12px;font-size:13px;font-weight:700;border-radius:18px}
+.photo-credit{position:absolute;right:4px;top:12px;color:#c4b5d5;font-size:10px;z-index:2;text-decoration:underline}
+ .mini{background:url(can-photo/lowrense-photo.png) center/contain no-repeat}.spin-controls button:focus-visible{outline:2px solid #d4b7ff}
+.hero-title{
+ display:block;width:fit-content;max-width:100%;margin:25px 0 20px;
+ font-size:clamp(52px,8.1vw,138px);line-height:1.04;letter-spacing:-.075em;
+ font-weight:900;padding:.04em .055em .08em 0;
+ color:#cfb4ff;background-image:linear-gradient(110deg,#8d5ee0 0%,#c49aff 22%,#fff5ff 37%,#c79aff 49%,#8353df 64%,#e4caff 79%,#8d5ee0 100%);
+ background-size:250% 100%;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ animation:heroReveal .85s cubic-bezier(.2,.7,.2,1) both,heroShine 4.8s linear infinite;
+}
+@keyframes heroShine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes heroReveal{from{opacity:0;transform:translateY(14px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:translateY(0);clip-path:inset(0)}}
+@media(max-width:800px){.hero-title{font-size:clamp(48px,14vw,105px);margin:20px 0 14px}}
+@media(prefers-reduced-motion:reduce){.hero-title{animation:none;background-position:40% 50%}}
+.project-pending{color:#d2b9ff;background:#a575ff18;border-color:#a575ff45;cursor:default}
+.contact-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:20px}
+.whatsapp{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:15px;background:#1f9e57;color:white;font-weight:700;border:1px solid #68df9b66;transition:background .2s,transform .2s}
+.whatsapp svg{width:25px;height:25px;flex-shrink:0}.whatsapp:hover{background:#19874a;transform:translateY(-2px)}
+.whatsapp:focus-visible{outline:2px solid #a4ffc6;outline-offset:3px}
+
+.telegram{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:15px;background:#238cc1;color:#fff;font-weight:700;border:1px solid #83d6ff66;transition:background .2s,transform .2s}
+.telegram svg{width:25px;height:25px;flex-shrink:0}.telegram:hover{background:#177baa;transform:translateY(-2px)}
+.telegram:focus-visible{outline:2px solid #ade5ff;outline-offset:3px}
+.project-image[src*="fallen-cover.png"]{object-fit:contain;background:linear-gradient(90deg,#161410 50%,#e5e2da 50%)}
+</style><link rel="icon" href="lowrense-signature.svg" type="image/svg+xml"><link rel="stylesheet" href="card-motion.css"><link rel="stylesheet" href="mobile.css">
+</head><body>
+<section class="hero" id="home"><nav class="nav"><a class="brand" href="#home"><img class="mark" src="lowrense-signature.svg" alt="" width="36" height="36">Lowrense</a><div class="links"><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#contacts">Контакты</a></div><canvas class="mini" id="mini" title="Энергетик Lowrense"></canvas><a class="contact" href="tel:+79219974767">Связаться ↗</a></nav>
+<div class="stage"><div class="copy"><span class="eyebrow"><i class="dot"></i> WEB DESIGN / DEVELOPMENT</span><h1 class="hero-title">Lowrense</h1><p class="lead">Создаю сайты с характером. Продуманный дизайн, плавная анимация и впечатление, которое остаётся.</p><div class="actions"><a class="btn primary" href="#works">Смотреть работы ↗</a><a class="btn secondary" href="#contacts">Обсудить проект</a></div></div>
+<div class="visual"><div class="glow"></div><div class="orbit"></div><div class="orbit two"></div><span class="spark s1">✦</span><span class="spark s2">✧</span><canvas id="can" tabindex="0" role="slider" aria-label="Вращение банки по горизонтали и вертикали" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></canvas><img id="photoCan" class="photo-can" src="can-photo/lowrense-photo.png" alt="Lowrense Energy на настоящей белой алюминиевой банке"><div class="spin-controls"><button type="button" id="leftSpin" aria-label="Повернуть влево">↶</button><button type="button" id="viewMode" class="view-mode" aria-pressed="true">Пауза</button><button type="button" id="exportCan" class="view-mode" title="Скачать 3D-модель">GLB ↓</button><button type="button" id="rightSpin" aria-label="Повернуть вправо">↷</button></div><span class="tag">LOWRENSE ENERGY · PEARL</span></div></div></section>
+<div class="strip"><span>✦ Digital studio</span><span>Creative web experiences</span><span>Lowrense / 2026</span></div>
+<main class="content"><section id="works"><span class="sectionlabel">01 / ПОРТФОЛИО</span><h2>Витрина проектов</h2><div class="cards" id="projectCards"></div></section>
+<section class="about" id="about"><span class="sectionlabel">02 / ОБО МНЕ</span><h2>Привет, я Lowrense</h2><p class="muted">Я создаю сайты с характером и ставлю себе высокую планку — делать их красивее, удобнее и ярче, чем Amazon. Продумываю дизайн, анимацию и каждую деталь, чтобы ваш проект выделялся с первого взгляда.</p></section>
+<section class="about" id="contacts"><span class="sectionlabel">03 / КОНТАКТЫ</span><h2>Есть идея?</h2><p class="muted">Позвони или напиши в WhatsApp или Telegram, чтобы обсудить свой сайт.</p><div class="contact-actions"><a class="phone" href="tel:+79219974767">+7 921 997-47-67 ↗</a>
+<a class="whatsapp" href="https://wa.me/79219974767" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 2a13.7 13.7 0 0 0-11.9 20.5L2 30l7.7-2a13.8 13.8 0 1 0 6.3-26Zm0 24.8a11.1 11.1 0 0 1-5.7-1.6l-.4-.2-4.5 1.2 1.2-4.4-.3-.5a11.1 11.1 0 1 1 9.7 5.5Zm6.1-8.3c-.3-.2-2-1-2.3-1.1-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.8.1-2.2-1.1-3.7-2-5.1-4.6-.3-.5.3-.5 1-1.8.1-.3.1-.5 0-.8l-1-2.4c-.3-.6-.6-.5-.8-.5h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.2 2.6 4 6.3 5.6 2.3 1 3.2 1.1 4.4.9.7-.1 2- .8 2.3-1.6.3-.8.3-1.5.2-1.7-.1-.2-.4-.3-.8-.5Z"/></svg>
+<span>WhatsApp</span></a><a class="telegram" href="https://t.me/Lqwrense" target="_blank" rel="noopener noreferrer" aria-label="Написать @Lqwrense в Telegram">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 3.4 2.7 10.8c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.7.1 1 .9 1 .6 0 .9-.3 1.2-.6l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l3.2-15.5c.3-1.4-.5-2-2-1.7ZM9.2 13.6l9.6-6.1c.5-.3 1-.1.6.3l-7.9 7.1-.3 3.4-2-4.7Z"/></svg>
+<span>Telegram · @Lqwrense</span></a></div></section></main>
+<footer class="footer"><strong>Lowrense © 2026</strong><div class="footvisual"><button class="motion" id="pause">Пауза анимации</button><a href="#home">Наверх ↑</a></div></footer>
+<script src="projects.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="vendor/GLTFExporter.js"></script>
+<script src="can-model.js"></script>
+<script src="can-view.js"></script>
+<script>
+const projectCards=document.getElementById('projectCards');
+for(let project of (window.LOWRENSE_PROJECTS||[])){
+ const card=document.createElement('article');card.className='card project-card';
+ if(project.image){const img=document.createElement('img');img.className='project-image';img.src=project.image;img.alt='Превью проекта '+project.title;img.loading='lazy';img.decoding='async';const media=document.createElement('div');media.className='project-media';media.append(img);card.append(media)}
+ if(project.avatar){const avatar=document.createElement('img');avatar.className='project-avatar';avatar.src=project.avatar;avatar.alt='Аватарка '+project.title;card.append(avatar)}
+ const body=document.createElement('div');body.className='cardbody';
+ const category=document.createElement('span');category.className='project-category';category.textContent=project.category||'Проект';
+ const title=document.createElement('h3');title.textContent=project.title;
+ const description=document.createElement('p');description.className='muted';description.textContent=project.description||'';
+ const link=document.createElement(project.status==='in-progress'?'span':'a');link.className='project-link';if(project.status==='in-progress'){link.classList.add('project-pending');link.textContent='● '+(project.statusLabel||'В разработке')}else{link.href=project.path;link.textContent='Открыть сайт ↗';link.target='_blank';link.rel='noopener'}
+ body.append(category,title,description,link);card.append(body);projectCards.append(card);
+}
+</script><script src="card-motion.js"></script>
+</body></html>
+
+
+

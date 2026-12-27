@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lowrense">
+<defs>
+ <radialGradient id="bg" cx=".35" cy=".23" r=".85"><stop stop-color="#39205e"/><stop offset=".55" stop-color="#170e2d"/><stop offset="1" stop-color="#080711"/></radialGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7e9ff"/><stop offset=".2" stop-color="#b76aff"/><stop offset=".48" stop-color="#6632bb"/><stop offset=".58" stop-color="#f1caff"/><stop offset=".8" stop-color="#7431c2"/><stop offset="1" stop-color="#ddb8ff"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#fff0ff"/><stop offset=".18" stop-color="#da9bff"/><stop offset=".4" stop-color="#9d3bff"/><stop offset=".55" stop-color="#6322c4"/><stop offset=".59" stop-color="#b35bff"/><stop offset=".82" stop-color="#7227d7"/><stop offset="1" stop-color="#d795ff"/></linearGradient>
+ <filter id="glow" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+ <path id="l" d="M176 42L42 249 226 291 202 276 62 242Z"/>
+ <path id="w" d="M337 82L254 283 476 144 267 375 575 88 294 343 493 128 273 259Z"/>
+</defs>
+<circle cx="256" cy="256" r="249" fill="url(#edge)"/>
+<circle cx="256" cy="256" r="245" fill="url(#bg)"/>
+<circle cx="256" cy="256" r="232" fill="none" stroke="#b77aff" stroke-opacity=".3"/>
+<g transform="translate(38 111) scale(.71)">
+ <g fill="#a335ff" stroke="#ae5dff" stroke-width="14" stroke-linejoin="round" filter="url(#glow)" opacity=".8"><use href="#l"/><use href="#w"/></g>
+ <g transform="translate(3 9)" fill="#3c126a" stroke="#51208d" stroke-width="5" stroke-linejoin="round"><use href="#l"/><use href="#w"/></g>
+ <g fill="url(#face)" stroke="url(#edge)" stroke-width="4" stroke-linejoin="round"><use href="#l"/><use href="#w"/></g>
+ <path d="M169 54L48 245 208 283M333 93L260 274 463 151M278 363L560 103" fill="none" stroke="#f5d9ff" stroke-opacity=".85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
