@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <title>Зерно — кофейня и своя обжарка</title>
+  <meta name="description" content="Кофейная карта «Зерна», свежая выпечка и способы приготовления. Выберите напиток или десерт в каталоге кофейни.">
+  <link rel="icon" href="avatar-photo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Зерно, на главную">
+      <img class="brand-icon" src="avatar-photo.jpg" alt="" width="36" height="36">
+      <span class="brand-name">зерно<span class="brand-dot">.</span><small>COFFEE HOUSE</small></span>
+    </a>
+    <nav id="nav" aria-label="Основная навигация">
+      <a href="index.html#menu">Меню</a><a href="coffee.html">Кофе</a><a href="bakery.html">Выпечка</a><a href="index.html#about">О кофейне</a><a href="index.html#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="openCart" aria-label="Открыть корзину">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="cart-label">Корзина</span><span id="cartCount">0</span>
+      </button>
+      <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="line"></span> COFFEE HOUSE / МОСКВА</div>
+        <h1>Искусство<br><em>кофе.</em></h1>
+        <p>Спешелти-кофе собственной обжарки, свежая выпечка и пространство для неспешных встреч. Откройте нашу кофейную карту.</p>
+        <div class="hero-actions"><a class="primary" href="#menu">Смотреть меню <span aria-hidden="true">↗</span></a><a class="hero-secondary" href="bakery.html">Выпечка <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Чашка кофе и круассан на столе">
+        <span class="photo-glint" aria-hidden="true"></span>
+        <div class="art-label"><span>ЗЕРНО / COFFEE</span><span>COFFEE &amp; BAKERY</span></div>
+        <div class="photo-index" aria-hidden="true">ЗЕРНО / 01</div>
+      </div>
+    </section>
+    <div class="info-strip">
+      <div><span class="info-icon">01</span><span>Собственная обжарка</span></div>
+      <div><span class="info-icon">02</span><span>Ежедневно 08:00–21:00</span></div>
+      <div><span class="info-icon">03</span><span>Москва, Покровка</span></div>
+    </div>
+    <section class="discover">
+      <div class="section-heading"><div><div class="eyebrow dark"><span class="line"></span> КОЛЛЕКЦИИ</div><h2>Выберите своё</h2></div><p>Две коллекции, созданные друг для друга.</p></div>
+      <div class="collection-tiles">
+        <a class="collection-tile" href="coffee.html"><img src="assets/photo-2.jpg" alt="Кофе с молочной пеной"><span><small>01 / COFFEE</small><strong>Кофейная карта</strong><b>↗</b></span></a>
+        <a class="collection-tile" href="bakery.html"><img src="assets/photo-4.jpg" alt="Свежие круассаны"><span><small>02 / BAKERY</small><strong>Выпечка и десерты</strong><b>↗</b></span></a>
+      </div>
+    </section>
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span class="line"></span> НАШЕ МЕНЮ</div><h2>Что выпьем?</h2></div>
+        <p>Кофейная классика, авторские напитки и свежая выпечка. В каждой позиции мы собрали сочетание выразительного вкуса и простых, качественных ингредиентов.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Категории меню">
+        <button class="active" data-filter="all">Всё меню</button>
+        <button data-filter="coffee">Кофе</button>
+        <button data-filter="other">Другие напитки</button>
+        <button data-filter="food">Выпечка</button>
+      </div>
+      <label class="catalog-search"><span>Поиск по меню</span><input type="search" id="catalogSearch" placeholder="Например, капучино"></label>
+      <div id="products" class="products"></div>
+      <div class="category-links"><a href="coffee.html">Вся кофейная карта ↗</a><a href="bakery.html">Вся выпечка ↗</a><a href="drinks.html">Другие напитки ↗</a></div>
+    </section>
+    <section class="about" id="about">
+      <div class="about-mark" aria-hidden="true">✳</div>
+      <div><div class="eyebrow"><span class="line"></span> О КОФЕЙНЕ</div><h2>Внимание<br><em>к деталям.</em></h2></div>
+      <p>В «Зерне» мы начинаем с выбора кофе. Подбираем партии по вкусовому профилю, обжариваем небольшими партиями и настраиваем рецепт под каждое зерно. Нам важно, чтобы первая чашка утром и последняя чашка вечером были одинаково хороши.</p>
+    </section>
+    <section class="craft" aria-label="Наш подход">
+      <div class="eyebrow dark"><span class="line"></span> НАШ ПОДХОД</div>
+      <h2>От зерна до чашки</h2>
+      <div class="craft-grid">
+        <article><span>01</span><h3>Выбор зерна</h3><p>Оцениваем аромат, сладость и баланс кислотности. Выбираем зерно, которое сохраняет выразительный вкус в эспрессо и молочных напитках.</p></article>
+        <article><span>02</span><h3>Свежая обжарка</h3><p>Обжариваем кофе небольшими партиями и даём ему раскрыться. Так мы сохраняем характер зерна и его естественную сладость.</p></article>
+        <article><span>03</span><h3>Приготовление</h3><p>Настраиваем помол, температуру и время экстракции. Бариста следит за рецептом и текстурой молока при приготовлении каждой чашки.</p></article>
+      </div>
+    </section>
+    <footer id="contacts">
+      <a class="brand" href="#top"><span class="brand-name">зерно<span class="brand-dot">.</span><small>COFFEE HOUSE</small></span></a>
+      <div><strong>Как нас найти</strong><p>Москва, ул. Покровка, 12</p></div>
+      <div><strong>Часы работы</strong><p>Ежедневно, 08:00–21:00</p></div>
+      <a href="#top">Наверх ↑</a>
+    </footer>
+  </main>
+  <dialog id="cartDialog">
+    <div class="dialog-head"><h2>Твой заказ</h2><button id="closeCart" aria-label="Закрыть">×</button></div>
+    <div id="cartItems"></div>
+    <div class="total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div>
+    <fieldset class="payment-methods"><legend>Способ оплаты</legend>
+      <label><input type="radio" name="payment" value="sbp" checked> СБП</label>
+      <label><input type="radio" name="payment" value="sber"> Сбер</label>
+      <label><input type="radio" name="payment" value="ton"> TON</label>
+    </fieldset>
+    <button class="primary checkout" id="checkout">Продолжить к оплате <span>↗</span></button>
+    <p id="cartNote" class="cart-note" role="status"></p>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="catalog.js"></script>
+  <script src="preparation.js"></script>
+  <script src="payment-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

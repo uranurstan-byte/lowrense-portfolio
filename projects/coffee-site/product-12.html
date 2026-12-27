@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f1e9"><title>Pain au chocolat — Зерно</title><link rel="icon" href="avatar-photo.jpg" type="image/jpeg"><link rel="stylesheet" href="style.css"></head>
+<body data-category="food"><div class="scroll-progress" aria-hidden="true"></div>
+<header class="header">
+    <a class="brand" href="index.html" aria-label="Зерно, на главную">
+      <img class="brand-icon" src="avatar-photo.jpg" alt="" width="36" height="36">
+      <span class="brand-name">зерно<span class="brand-dot">.</span><small>COFFEE HOUSE</small></span>
+    </a>
+    <nav id="nav" aria-label="Основная навигация">
+      <a href="index.html#menu">Меню</a><a href="coffee.html">Кофе</a><a href="bakery.html">Выпечка</a><a href="index.html#about">О кофейне</a><a href="index.html#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="openCart" aria-label="Открыть корзину">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="cart-label">Корзина</span><span id="cartCount">0</span>
+      </button>
+      <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">☰</button>
+    </div>
+  </header><main><section class="detail">
+  <div class="breadcrumbs"><a href="index.html">Главная</a> / <a href="bakery.html">Выпечка</a> / <span>Pain au chocolat</span></div>
+  <div class="detail-grid"><div class="detail-photo"><img src="assets/photo-12.jpg" alt="Pain au chocolat"></div>
+  <div class="detail-copy"><div class="eyebrow dark"><span class="line"></span> ВЫПЕЧКА</div>
+  <h1>Pain au chocolat</h1><p class="detail-desc">Французская слоёная выпечка с тёмным шоколадом внутри. Хрустящие масляные слои и мягкая начинка.</p>
+  <div class="composition"><strong>Состав</strong><p>Пшеничная мука, масло, тёмный шоколад, молоко, яйцо</p></div>
+  <div class="detail-order"><strong>280 ₽</strong><button class="primary" data-add="12">В корзину <span>+</span></button></div>
+  </div></div>
+  <section class="preparation"><div class="eyebrow dark"><span class="line"></span> РЕЦЕПТ И ТЕХНИКА</div>
+  <h2>Как готовим</h2><p class="preparation-intro">Основные этапы для позиции «Pain au chocolat».</p>
+  <div class="preparation-steps"><article><span>01</span><h3>Слоёное тесто</h3><p>Готовим дрожжевое тесто и складываем его со сливочным маслом, охлаждая между раскатками.</p></article><article><span>02</span><h3>Шоколадная начинка</h3><p>Нарезаем тесто прямоугольниками, заворачиваем в них полоски тёмного шоколада и оставляем на расстойку.</p></article><article><span>03</span><h3>Выпечка</h3><p>Выпекаем до золотистой корочки и раскрытия слоёв. Даём выпечке немного остыть перед подачей.</p></article></div></section>
+  <div class="pairing"><div><div class="eyebrow dark"><span class="line"></span> РЕКОМЕНДУЕМ</div><h2>Подать вместе</h2></div>
+  <a href="product-5.html"><img src="assets/photo-5.jpg" alt=""><span>Эспрессо · 160 ₽ ↗</span></a></div>
+  <a class="back-link" href="bakery.html">← Вернуться в каталог</a></section></main><footer id="contacts">
+      <a class="brand" href="index.html"><span class="brand-name">зерно<span class="brand-dot">.</span><small>COFFEE HOUSE</small></span></a>
+      <div><strong>Как нас найти</strong><p>Москва, ул. Покровка, 12</p></div>
+      <div><strong>Часы работы</strong><p>Ежедневно, 08:00–21:00</p></div>
+      <a href="index.html">Наверх ↑</a>
+    </footer>  <dialog id="cartDialog">
+    <div class="dialog-head"><h2>Твой заказ</h2><button id="closeCart" aria-label="Закрыть">×</button></div>
+    <div id="cartItems"></div>
+    <div class="total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div>
+    <fieldset class="payment-methods"><legend>Способ оплаты</legend>
+      <label><input type="radio" name="payment" value="sbp" checked> СБП</label>
+      <label><input type="radio" name="payment" value="sber"> Сбер</label>
+      <label><input type="radio" name="payment" value="ton"> TON</label>
+    </fieldset>
+    <button class="primary checkout" id="checkout">Продолжить к оплате <span>↗</span></button>
+    <p id="cartNote" class="cart-note" role="status"></p>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="catalog.js"></script>
+  <script src="preparation.js"></script>
+  <script src="payment-config.js"></script>
+  <script src="app.js"></script>
+</body></html>

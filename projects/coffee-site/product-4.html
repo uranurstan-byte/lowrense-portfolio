@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f1e9"><title>Круассан — Зерно</title><link rel="icon" href="avatar-photo.jpg" type="image/jpeg"><link rel="stylesheet" href="style.css"></head>
+<body data-category="food"><div class="scroll-progress" aria-hidden="true"></div>
+<header class="header">
+    <a class="brand" href="index.html" aria-label="Зерно, на главную">
+      <img class="brand-icon" src="avatar-photo.jpg" alt="" width="36" height="36">
+      <span class="brand-name">зерно<span class="brand-dot">.</span><small>COFFEE HOUSE</small></span>
+    </a>
+    <nav id="nav" aria-label="Основная навигация">
+      <a href="index.html#menu">Меню</a><a href="coffee.html">Кофе</a><a href="bakery.html">Выпечка</a><a href="index.html#about">О кофейне</a><a href="index.html#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="openCart" aria-label="Открыть корзину">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="cart-label">Корзина</span><span id="cartCount">0</span>
+      </button>
+      <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">☰</button>
+    </div>
+  </header><main><section class="detail">
+  <div class="breadcrumbs"><a href="index.html">Главная</a> / <a href="bakery.html">Выпечка</a> / <span>Круассан</span></div>
+  <div class="detail-grid"><div class="detail-photo"><img src="assets/photo-4.jpg" alt="Круассан"></div>
+  <div class="detail-copy"><div class="eyebrow dark"><span class="line"></span> ВЫПЕЧКА</div>
+  <h1>Круассан</h1><p class="detail-desc">Слоёное тесто на сливочном масле. Хрустящая золотистая корочка и нежная середина.</p>
+  <div class="composition"><strong>Состав</strong><p>Пшеничная мука, сливочное масло, молоко, яйцо</p></div>
+  <div class="detail-order"><strong>220 ₽</strong><button class="primary" data-add="4">В корзину <span>+</span></button></div>
+  </div></div>
+  <section class="preparation"><div class="eyebrow dark"><span class="line"></span> РЕЦЕПТ И ТЕХНИКА</div>
+  <h2>Как готовим</h2><p class="preparation-intro">Основные этапы для позиции «Круассан».</p>
+  <div class="preparation-steps"><article><span>01</span><h3>Замес</h3><p>Готовим дрожжевое тесто из муки, молока и основных ингредиентов. Даём тесту отдохнуть и охладиться.</p></article><article><span>02</span><h3>Слоение</h3><p>Закладываем сливочное масло и несколько раз раскатываем и складываем тесто с охлаждением между этапами.</p></article><article><span>03</span><h3>Расстойка и выпечка</h3><p>Формуем круассаны, даём им подняться и выпекаем до золотистой корочки. Перед подачей слегка остужаем.</p></article></div></section>
+  <div class="pairing"><div><div class="eyebrow dark"><span class="line"></span> РЕКОМЕНДУЕМ</div><h2>Подать вместе</h2></div>
+  <a href="product-1.html"><img src="assets/photo-1.jpg" alt=""><span>Капучино · 240 ₽ ↗</span></a></div>
+  <a class="back-link" href="bakery.html">← Вернуться в каталог</a></section></main><footer id="contacts">
+      <a class="brand" href="index.html"><span class="brand-name">зерно<span class="brand-dot">.</span><small>COFFEE HOUSE</small></span></a>
+      <div><strong>Как нас найти</strong><p>Москва, ул. Покровка, 12</p></div>
+      <div><strong>Часы работы</strong><p>Ежедневно, 08:00–21:00</p></div>
+      <a href="index.html">Наверх ↑</a>
+    </footer>  <dialog id="cartDialog">
+    <div class="dialog-head"><h2>Твой заказ</h2><button id="closeCart" aria-label="Закрыть">×</button></div>
+    <div id="cartItems"></div>
+    <div class="total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div>
+    <fieldset class="payment-methods"><legend>Способ оплаты</legend>
+      <label><input type="radio" name="payment" value="sbp" checked> СБП</label>
+      <label><input type="radio" name="payment" value="sber"> Сбер</label>
+      <label><input type="radio" name="payment" value="ton"> TON</label>
+    </fieldset>
+    <button class="primary checkout" id="checkout">Продолжить к оплате <span>↗</span></button>
+    <p id="cartNote" class="cart-note" role="status"></p>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="catalog.js"></script>
+  <script src="preparation.js"></script>
+  <script src="payment-config.js"></script>
+  <script src="app.js"></script>
+</body></html>
