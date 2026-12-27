@@ -48,3 +48,21 @@
   .service-header nav { gap: 14px; }
   .service-main { width: calc(100% - 32px); }
 }
+
+.case-cover {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  margin: 30px 0;
+  border: 1px solid #ffffff26;
+  border-radius: 22px;
+}
+.case-main > p, .case-main section > p { max-width: 780px; }
+.case-main section p { font-size: 17px; }
+.project-card .cardbody > a:not(.project-link) {
+  color: #d7beff;
+  padding: 4px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
