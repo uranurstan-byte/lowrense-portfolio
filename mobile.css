@@ -81,4 +81,9 @@
   .visual .orbit { width: 82%; box-shadow: 0 0 12px #9864ff30; }
   .visual .orbit.two { width: 90%; }
   .visual .glow, .visual .orbit { pointer-events: none; }
+  .visual .orbit, .visual .orbit.two {
+    top: calc((100% - 64px) / 2);
+    left: 50%;
+    transform: translate(-50%, -50%) rotateX(67deg) rotate(-25deg);
+  }
 }
