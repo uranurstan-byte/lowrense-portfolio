@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#aa6041"/><stop offset="1" stop-color="#542b24"/></radialGradient>
+ <radialGradient id="plate"><stop stop-color="#b39172"/><stop offset=".58" stop-color="#e4c4a0"/><stop offset=".82" stop-color="#cba783"/><stop offset=".95" stop-color="#f0d7b4"/><stop offset="1" stop-color="#a27c5e"/></radialGradient>
+ <radialGradient id="cup" cx=".35" cy=".25"><stop stop-color="#fff5df"/><stop offset=".7" stop-color="#ead9bd"/><stop offset=".9" stop-color="#c7ac8e"/><stop offset="1" stop-color="#f5e5c9"/></radialGradient>
+ <radialGradient id="coffee" cx=".45" cy=".45"><stop stop-color="#d6934d"/><stop offset=".65" stop-color="#b8662e"/><stop offset=".88" stop-color="#9a4c22"/><stop offset=".96" stop-color="#713319"/><stop offset="1" stop-color="#d4924d"/></radialGradient>
+ <linearGradient id="bean" x2="1" y2="1"><stop stop-color="#a86a46"/><stop offset=".45" stop-color="#63351f"/><stop offset="1" stop-color="#351e17"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="15"/></filter>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter>
+ <g id="b"><ellipse rx="15" ry="9" fill="#321b12" opacity=".6" transform="translate(2 5)"/><ellipse rx="15" ry="9" fill="url(#bean)"/><path d="M-12 2 Q-4 -5 1 -1 T12 -2" fill="none" stroke="#291710" stroke-width="2.3"/><path d="M-10 -4 Q-3 -8 3 -6" fill="none" stroke="#c58b60" opacity=".5"/></g>
+</defs>
+<path fill="url(#bg)" d="M0 0H760V640H0z"/>
+<g opacity=".13" stroke="#e0a57b" stroke-width="1"><path d="M-100 100L600 650M-100 120L600 670M-100 140L600 690M-100 160L600 710M-100 180L600 730"/></g>
+<ellipse cx="394" cy="359" rx="247" ry="235" fill="#2c160e" opacity=".65" filter="url(#shadow)"/>
+<g transform="translate(373 310) rotate(-17)">
+ <circle cy="9" r="220" fill="#805a42"/>
+ <circle r="220" fill="url(#plate)"/>
+ <circle r="205" fill="none" stroke="#f3d9b4" stroke-width="2" opacity=".7"/>
+ <circle r="182" fill="none" stroke="#b48b68" stroke-width="2" opacity=".55"/>
+ <ellipse cx="10" cy="15" rx="157" ry="152" fill="#69432b" opacity=".55" filter="url(#shadow)"/>
+ <path d="M125 -34 C195 -50 202 -16 194 13 C188 39 166 48 129 36 L124 16 C154 28 174 23 177 6 C181 -11 167 -18 131 -10Z" fill="url(#cup)" stroke="#b79b7c" stroke-width="2"/>
+ <circle cy="5" r="150" fill="#bba084"/>
+ <circle r="150" fill="url(#cup)"/>
+ <circle r="134" fill="#a98564"/>
+ <circle r="130" fill="url(#coffee)"/>
+ <circle r="125" fill="none" stroke="#e3a65e" stroke-width="2" opacity=".6"/>
+ <g fill="#f3d7a1" stroke="#e6bb7c" stroke-width="1">
+  <path d="M-6 101 C-13 68 -49 63 -66 37 C-85 8 -70 -13 -48 -7 C-26 -2 -12 23 0 47 C11 17 26 -6 49 -10 C76 -13 83 11 67 34 C47 64 10 69 -6 101Z"/>
+  <path d="M-2 74 C-17 42 -60 34 -70 5 C-81 -25 -60 -40 -39 -27 C-20 -17 -7 7 0 29 C8 3 22 -21 42 -30 C65 -42 82 -21 67 5 C49 36 14 43 -2 74Z"/>
+  <path d="M0 48 C-14 17 -54 8 -60 -19 C-68 -46 -46 -57 -28 -44 C-12 -32 -4 -13 0 5 C6 -18 18 -38 34 -47 C54 -60 69 -43 57 -19 C43 8 12 19 0 48Z"/>
+  <path d="M0 24 C-10 -4 -43 -13 -48 -35 C-53 -59 -33 -65 -19 -53 C-8 -44 -2 -28 0 -15 C4 -33 12 -48 25 -57 C42 -68 56 -55 46 -35 C35 -12 8 -3 0 24Z"/>
+  <path d="M0 -3 C-8 -25 -31 -32 -34 -50 C-38 -70 -22 -74 -12 -64 C-5 -57 -1 -48 0 -38 C4 -55 10 -65 21 -70 C35 -77 43 -65 35 -51 C24 -31 7 -25 0 -3Z"/>
+  <path d="M0 -35 C-5 -52 -20 -57 -19 -72 C-18 -85 -8 -88 0 -76 C8 -90 21 -84 20 -72 C19 -57 5 -51 0 -35Z"/>
+ </g>
+ <path d="M-7 104 Q8 49 0 -72" fill="none" stroke="#f7dfb0" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g><use href="#b" transform="translate(105 431) rotate(34)"/><use href="#b" transform="translate(84 465) rotate(-40)"/><use href="#b" transform="translate(118 475) rotate(77)"/><use href="#b" transform="translate(153 501) rotate(-15)"/><use href="#b" transform="translate(102 520) rotate(23)"/><use href="#b" transform="translate(183 530) rotate(-58)"/><use href="#b" transform="translate(648 129) rotate(40)"/><use href="#b" transform="translate(679 148) rotate(-24)"/><use href="#b" transform="translate(650 169) rotate(80)"/></g>
+<path d="M0 0H760V640H0z" filter="url(#grain)" opacity=".15" style="mix-blend-mode:soft-light"/>
+</svg>
