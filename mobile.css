@@ -78,8 +78,8 @@
   }
   .visual .photo-can { height: calc(100% - 64px); }
   .visual .spin-controls { bottom: 8px; }
-  .visual .orbit { width: 82%; box-shadow: 0 0 12px #9864ff30; }
-  .visual .orbit.two { width: 90%; }
+  .visual .orbit { width: 64%; box-shadow: 0 0 12px #9864ff30; }
+  .visual .orbit.two { width: 72%; }
   .visual .glow, .visual .orbit { pointer-events: none; }
   .visual .orbit, .visual .orbit.two {
     top: calc((100% - 64px) / 2);
