@@ -25,6 +25,10 @@ scene.add(new T.HemisphereLight(0xfff5ff,0x332344,1.2));
 function light(color,power,x,y,z){let l=new T.DirectionalLight(color,power);l.position.set(x,y,z);scene.add(l)}
 light(0xffffff,2.0,-3,4,4);light(0x9ccfff,1.45,3,1,-2);light(0xe1f4ff,.75,2,2,3);
 const model=makeLowrenseCan(T),turn=new T.Group();turn.add(model);scene.add(turn);
+const bounds=new T.Box3().setFromObject(model).getBoundingSphere(new T.Sphere());
+const fitRadius=bounds.radius+bounds.center.length();
+const cameraDirection=camera.position.clone().normalize();
+const baseDistance=camera.position.length();
 // Soft contact shadow, kept separate from the exported product.
 let sc=document.createElement('canvas');sc.width=sc.height=256;let ctx=sc.getContext('2d'),grad=ctx.createRadialGradient(128,128,2,128,128,124);
 grad.addColorStop(0,'rgba(14,5,30,.6)');grad.addColorStop(.34,'rgba(14,5,30,.32)');grad.addColorStop(1,'rgba(14,5,30,0)');ctx.fillStyle=grad;ctx.fillRect(0,0,256,256);
@@ -50,7 +54,12 @@ function wake(){
 }
 function resize(){
  let r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;
- renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix();
+ renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;
+ const halfV=T.MathUtils.degToRad(camera.fov/2);
+ const halfH=Math.atan(Math.tan(halfV)*camera.aspect);
+ const fitDistance=fitRadius*1.12/Math.sin(Math.min(halfV,halfH));
+ camera.position.copy(cameraDirection).multiplyScalar(Math.max(baseDistance,fitDistance));
+ camera.lookAt(0,0,0);camera.updateProjectionMatrix();
  dirty=true;wake();
 }
 function frame(ms){

@@ -65,3 +65,20 @@
 }
 [hidden] { display: none !important; }
 .visual.no-3d #can { pointer-events: none; }
+@media (max-width: 800px) {
+  .hero, .stage, .visual { overflow: visible; }
+  .visual { height: clamp(400px, 120vw, 620px); min-width: 0; }
+  .visual #can {
+    width: 100%;
+    height: calc(100% - 64px);
+    left: 0;
+    top: 0;
+    right: auto;
+    bottom: auto;
+  }
+  .visual .photo-can { height: calc(100% - 64px); }
+  .visual .spin-controls { bottom: 8px; }
+  .visual .orbit { width: 82%; box-shadow: 0 0 12px #9864ff30; }
+  .visual .orbit.two { width: 90%; }
+  .visual .glow, .visual .orbit { pointer-events: none; }
+}
